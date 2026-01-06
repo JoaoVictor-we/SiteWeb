@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecJá - Soluções Inovadoras</title>
+    <link rel="stylesheet" href="./estilos/style.css">
+</head>
+<body>
+    <!-- Header e Menu -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>TecJá</h1>
+            </div>
+            <nav class="nav">
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+                <ul class="menu" id="menu">
+                    <li><a href="#inicio" class="nav-link">Início</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="btn btn-primary" id="openPopupBtn">Saiba Mais</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">Transforme sua Visão em Realidade</h2>
+                <p class="hero-subtitle">Soluções inovadoras para impulsionar seu negócio ao próximo nível</p>
+                <button class="btn btn-primary btn-large">Começar Agora</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="servicos">
+        <div class="container">
+            <h2 class="section-title">Nossos Serviços</h2>
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-icon">💡</div>
+                    <h3>Consultoria</h3>
+                    <p>Análise profunda de seus processos e recomendações estratégicas.</p>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-icon">⚙️</div>
+                    <h3>Desenvolvimento</h3>
+                    <p>Criação de soluções personalizadas para suas necessidades.</p>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-icon">🚀</div>
+                    <h3>Implementação</h3>
+                    <p>Lançamento e suporte contínuo de suas soluções.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2 class="section-title">Sobre Nós</h2>
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <p>Somos uma empresa dedicada a transformar ideias em soluções reais e impactantes. Com mais de 10 anos de experiência, ajudamos centenas de empresas a alcançar seus objetivos através de tecnologia inovadora e consultoria estratégica.</p>
+                    <p>Nossa equipe é composta por profissionais apaixonados por excelência e inovação contínua.</p>
+                </div>
+                <div class="sobre-image">
+                    <img src="./imagens/sobre.jpg" alt="Sobre a empresa">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <form class="formulario" id="formularioContato" method="GET">
+                <div class="form-group">
+                    <label for="nome">Nome Completo *</label>
+                    <input 
+                        type="text" 
+                        id="nome" 
+                        name="nome" 
+                        placeholder="Seu nome"
+                        required
+                    >
+                    <span class="erro" id="erroNome"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="seu@email.com"
+                        required
+                    >
+                    <span class="erro" id="erroEmail"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefone">Telefone *</label>
+                    <input 
+                        type="tel" 
+                        id="telefone" 
+                        name="telefone" 
+                        placeholder="(11) 99999-9999"
+                        required
+                    >
+                    <span class="erro" id="erroTelefone"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="empresa">Empresa *</label>
+                    <input 
+                        type="text" 
+                        id="empresa" 
+                        name="empresa" 
+                        placeholder="Nome da empresa"
+                        required
+                    >
+                    <span class="erro" id="erroEmpresa"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="servico">Serviço de Interesse *</label>
+                    <select id="servico" name="servico" required>
+                        <option value="">Selecione um serviço</option>
+                        <option value="consultoria">Consultoria</option>
+                        <option value="desenvolvimento">Desenvolvimento</option>
+                        <option value="implementacao">Implementação</option>
+                    </select>
+                    <span class="erro" id="erroServico"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem">Mensagem *</label>
+                    <textarea 
+                        id="mensagem" 
+                        name="mensagem" 
+                        placeholder="Conte-nos sobre seu projeto"
+                        rows="5"
+                        required
+                    ></textarea>
+                    <span class="erro" id="erroMensagem"></span>
+                </div>
+
+                <div class="form-group checkbox">
+                    <input 
+                        type="checkbox" 
+                        id="aceitar" 
+                        name="aceitar" 
+                        required
+                    >
+                    <label for="aceitar">Concordo com os termos e condições *</label>
+                    <span class="erro" id="erroAceitar"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-large">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Modal/Popup -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="closePopupBtn">&times;</button>
+            <h2>Promoção Especial!</h2>
+            <p>Descubra como podemos transformar seu negócio com 30% de desconto em nossas soluções iniciais.</p>
+            <p class="promo-code">Código: <strong>TECHJA</strong></p>
+            <button class="btn btn-primary" id="closePopupBtnAlt">Aproveitar Oferta</button>
+        </div>
+    </div>
+
+    <!-- Overlay do Modal -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>TechJá</h4>
+                    <p>Transformando ideias em soluções inovadoras.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>Email: joaovic3247@gmail.com</p>
+                    <p>Tel: (41) 996793057</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TechJá. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./scripts/main.js"></script>
+    <script src="./scripts/form-validation.js"></script>
+</body>
+</html>
